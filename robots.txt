@@ -1,5 +1,20 @@
 User-agent: *
-Disallow:
 Allow: /
+Disallow:
 
-Sitemap: https://avenueplazahurghada.github.io/sitemap-index.xml
+
+Sitemap: https://avenueplazahurghada.github.io/img-sitemap-ar.xml
+
+Sitemap: https://avenueplazahurghada.github.io/img-sitemap-de.xml
+
+Sitemap: https://avenueplazahurghada.github.io/img-sitemap-eng.xml
+
+Sitemap: https://avenueplazahurghada.github.io/img-sitemap-rus.xml
+
+Sitemap: https://avenueplazahurghada.github.io/sitemap-de.xml
+
+Sitemap: https://avenueplazahurghada.github.io/sitemap-rus.xml
+
+Sitemap: https://avenueplazahurghada.github.io/sitemap.xml
+
+Sitemap: https://avenueplazahurghada.github.io/sitemapeng.xml
