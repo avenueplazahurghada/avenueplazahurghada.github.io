@@ -3,18 +3,18 @@ Allow: /
 Disallow:
 
 
-Sitemap: https://avenueplazahurghada.github.io/img-sitemap-ar.xml
+Sitemap: https://hurghadaavenue.github.io/img-sitemap-ar.xml
 
-Sitemap: https://avenueplazahurghada.github.io/img-sitemap-de.xml
+Sitemap: https://hurghadaavenue.github.io/img-sitemap-de.xml
 
-Sitemap: https://avenueplazahurghada.github.io/img-sitemap-eng.xml
+Sitemap: https://hurghadaavenue.github.io/img-sitemap-eng.xml
 
-Sitemap: https://avenueplazahurghada.github.io/img-sitemap-rus.xml
+Sitemap: https://hurghadaavenue.github.io/img-sitemap-rus.xml
 
-Sitemap: https://avenueplazahurghada.github.io/sitemap-de.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-de.xml
 
-Sitemap: https://avenueplazahurghada.github.io/sitemap-rus.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-rus.xml
 
-Sitemap: https://avenueplazahurghada.github.io/sitemap.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap.xml
 
-Sitemap: https://avenueplazahurghada.github.io/sitemapeng.xml
+Sitemap: https://hurghadaavenue.github.io/sitemapeng.xml
